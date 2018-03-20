@@ -1,0 +1,1 @@
+[Home](https://github.com/MrLordSith/Alpha-Mod/wiki)
