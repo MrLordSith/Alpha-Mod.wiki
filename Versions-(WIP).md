@@ -1,0 +1,33 @@
+3rd March, 2018
+"MINECRAFT ALPHA MOD TEST"
+-Changed version text to "MINECRAFT ALPHA MOD TEST"
+-Made iron texture desaturated
+-Modified grass foliage color
+-Default steve skin is the pre classic one
+-Spider texture is modified to look like 0.26 spider
+4th March, 2018
+-Added Herobrine (As EntityLiving)
+-Added Pigmans
+
+-0.0.9a
+-Changed World generation
+-Changed gold iron and diamond textures
+-Bug where you can't make anything that has iron
+-Hell is replaced with Sky Dimension
+5th March, 2018
+-0.0.10a
+-Added Pre-classic grass and craftable by putting 1 dirt block
+-Added old gold block crafted by putting gold ingots around and leaving the center empty
+-Added Pre-classic cobblestone and crafted by putting 1 cobblestone block
+-Added old brick and old cyan wool block
+-Added old pigs (0.24_05)
+6th March, 2018
+-Changed world generation again
+-Changed Herobrine from EntityLiving to EntityHerobrine
+-Added Humans and now are spawnable in the Overworld
+-Changed grass foliage color
+
+UNFINISHED
+
+
+
