@@ -1,3 +1,5 @@
+_All modern versions and their changelog can be found on the [releases page](https://github.com/MrLordSith/Alpha-Mod/releases)._
+
 **3rd March, 2018 "MINECRAFT ALPHA MOD TEST"**
 * Changed version text to "MINECRAFT ALPHA MOD TEST"
 * Made iron texture desaturated
