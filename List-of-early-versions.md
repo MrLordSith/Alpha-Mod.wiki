@@ -60,3 +60,46 @@ _All modern versions and their changelog can be found on the [releases page](htt
 **14th March, 2018**
 * Old cactus added
 
+**18th March, 2018**
+* Tweaked World Generation Noise once again
+* Alpha Trees
+* Sapling texture is now darker
+* Nether is replaced with a new dimension (Classic)
+* Classic dimension is now Alpha dimension
+
+**19th March, 2018**
+* Nether is back again and Alpha dimension is removed
+* Pre-release Alpha 1.2.0 Pigmen (diamond sword and original skin)
+* Alpha Biome (Forest) is infinite (Bug)
+* Added Classic Slime
+
+**20th March, 2018**
+* More trees spawn in the Alpha biome
+
+**28th March, 2018**
+* Biomes fixed
+* Generator Noise is resetted
+* New mobs no longer spawn
+* Server jars are made
+
+**28th March, 2018 "MULTIPLAYER TEST"**
+* Server jar release
+* Client jar release
+* Mobs Classic Slime and Classic Pig now spawn rarely in Forest
+* Video is recorded of very first server
+* Bug where skins stopped working
+
+**28th March, 2018 "0.0.12a_01"**
+* All skins are now the old mirrored steve with beard skin from 0.0.16a
+
+**28th March, 2018 "0.0.12a_02"**
+* Bug where skins stopped working fixed
+
+**28th March, 2018 "0.0.12a_03"**
+* Bug where version number says _02 instead of _03
+* Textures on terrain.png modified
+
+**29th March, 2018 "0.0.13a"**
+* Added back explosive creepers
+* Bug in server where it crashes when a explosive creeper spawns
+* Added back Herobrine
