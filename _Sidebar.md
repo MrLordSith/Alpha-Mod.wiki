@@ -4,20 +4,20 @@
 * [List of early versions](https://github.com/MrLordSith/Alpha-Mod/wiki/List-of-early-versions)
 
 **Blocks**
-* [Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/brick)
-* [Cloth](https://github.com/MrLordSith/Alpha-Mod/wiki/cloth)
-* [Gold](https://github.com/MrLordSith/Alpha-Mod/wiki/gold)
+* [Old Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/brick)
+* [Classic Cloth](https://github.com/MrLordSith/Alpha-Mod/wiki/cloth)
+* [Old Gold](https://github.com/MrLordSith/Alpha-Mod/wiki/gold)
 * [Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/grass)
 
 **Generation**
 * [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
 * [Pre-Classic Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/preclassic/biome)
 * [Sky Dimension](https://github.com/MrLordSith/Alpha-Mod/wiki/indev/sky)
-* [Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/trees)
+* [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/trees)
 
 **Mobs**
-* [Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/creeper)
+* [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/creeper)
 * [Human](https://github.com/MrLordSith/Alpha-Mod/wiki/human)
-* [Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/pig)
-* [Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/spider)
-* [Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/zombiepig)
+* [Classic Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/pig)
+* [0.26 Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/spider)
+* [Pre Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/zombiepig)
