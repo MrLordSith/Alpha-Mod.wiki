@@ -42,7 +42,7 @@ _All modern versions and their changelog can be found on the [releases page](htt
 * Ores spawn more now
 * Changed Old Gold craft to Furnace
 
-**20:54:42 (hour, minute, second) 8th March, 2018 "0.0.11a"
+**20:54:42 (hour, minute, second) 8th March, 2018 "0.0.11a"**
 
 **10th March, 2018**
 * Cows now have a mixed texture with the old one
@@ -55,7 +55,7 @@ _All modern versions and their changelog can be found on the [releases page](htt
 * Humans re-added with Old Classic code
 * Added old animation when walking
 
-**18:38:30 (hour, minute, second) 12th March, 2018 "0.0.12a"
+**18:38:30 (hour, minute, second) 12th March, 2018 "0.0.12a"**
 
 **14th March, 2018**
 * Old cactus added
