@@ -16,8 +16,8 @@
 * [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/trees)
 
 **Mobs**
-* [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/explosivecreeper)
+* [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/explosive-creeper)
 * [Human](https://github.com/MrLordSith/Alpha-Mod/wiki/human)
 * [Classic Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/classicpig)
 * [0.26 Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/026spider)
-* [Pre Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/prezombiepig)
+* [Pre Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/Pre-release-1.2.0-zombie-pigmen)
