@@ -14,6 +14,7 @@
 * [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
 * [Pre-Classic Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/pre-classic-biome)
 * [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-trees)
+* [Alpha Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/Alpha-Biome)
 
 **Mobs**
 * [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/explosive-creeper)
