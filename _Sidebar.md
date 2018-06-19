@@ -6,9 +6,9 @@
 
 **Blocks**
 * [Old Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/old-brick)
-* [Classic Cloth](https://github.com/MrLordSith/Alpha-Mod/wiki/cloth)
-* [Old Gold](https://github.com/MrLordSith/Alpha-Mod/wiki/old-gold-block)
-* [Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-grass)
+* [Classic Cyan Wool](https://github.com/MrLordSith/Alpha-Mod/wiki/classic-cyan-wool)
+* [Old Gold Block](https://github.com/MrLordSith/Alpha-Mod/wiki/old-gold-block)
+* [Alpha Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-grass)
 
 **Generation**
 * [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
