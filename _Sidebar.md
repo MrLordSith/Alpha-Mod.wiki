@@ -2,6 +2,7 @@
 * [Home](https://github.com/MrLordSith/Alpha-Mod/wiki)
 * [Installing](https://github.com/MrLordSith/Alpha-Mod/wiki/Installing)
 * [List of early versions](https://github.com/MrLordSith/Alpha-Mod/wiki/List-of-early-versions)
+* [Downloads](https://github.com/MrLordSith/Alpha-Mod/releases)
 
 **Blocks**
 * [Old Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/brick)
