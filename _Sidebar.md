@@ -5,20 +5,20 @@
 * [Downloads](https://github.com/MrLordSith/Alpha-Mod/releases)
 
 **Blocks**
-* [Old Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/brick)
+* [Old Brick](https://github.com/MrLordSith/Alpha-Mod/wiki/old_brick)
 * [Classic Cloth](https://github.com/MrLordSith/Alpha-Mod/wiki/cloth)
-* [Old Gold](https://github.com/MrLordSith/Alpha-Mod/wiki/gold)
-* [Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/grass)
+* [Old Gold](https://github.com/MrLordSith/Alpha-Mod/wiki/old_gold_block)
+* [Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha_grass)
 
 **Generation**
 * [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
 * [Pre-Classic Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/pre-classic-biome)
 * [Sky Dimension](https://github.com/MrLordSith/Alpha-Mod/wiki/indev/sky)
-* [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/trees)
+* [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha_trees)
 
 **Mobs**
 * [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/explosive-creeper)
 * [Human](https://github.com/MrLordSith/Alpha-Mod/wiki/human)
 * [Classic Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/classicpig)
-* [0.26 Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/026spider)
+* [0.26 Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/0.26_spider)
 * [Pre Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/Pre-Zombie-Pigman)
