@@ -4,8 +4,8 @@ The Explosive Creeper is one of the new mobs introduced in this mod. His skin is
 His explosion is much bigger and can kill you even if your 2 blocks away. He spawns in the nether and makes a different pitched sound, similar to the Creeper when he's going to explode.
 
 
-![](https://imgur.com/sGob2GZ)
+![](https://i.imgur.com/sGob2GZ.png)
 
-![](https://imgur.com/AFmeX00)
+![](https://i.imgur.com/AFmeX00.png)
 
 
