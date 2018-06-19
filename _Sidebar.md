@@ -13,7 +13,6 @@
 **Generation**
 * [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
 * [Pre-Classic Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/pre-classic-biome)
-* [Sky Dimension](https://github.com/MrLordSith/Alpha-Mod/wiki/indev/sky)
 * [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-trees)
 
 **Mobs**
