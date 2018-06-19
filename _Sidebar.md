@@ -19,6 +19,6 @@
 **Mobs**
 * [Explosive Creeper](https://github.com/MrLordSith/Alpha-Mod/wiki/explosive-creeper)
 * [Human](https://github.com/MrLordSith/Alpha-Mod/wiki/human)
-* [Classic Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/classicpig)
+* [Classic Pig](https://github.com/MrLordSith/Alpha-Mod/wiki/classic-pig)
 * [0.26 Spider](https://github.com/MrLordSith/Alpha-Mod/wiki/0.26-spider)
 * [Pre Zombie Pigman](https://github.com/MrLordSith/Alpha-Mod/wiki/Pre-Zombie-Pigman)
