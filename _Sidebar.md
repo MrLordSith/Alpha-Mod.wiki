@@ -12,7 +12,7 @@
 * [Alpha Grass](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-grass)
 
 **Generation**
-* [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/icedesert)
+* [Ice Desert](https://github.com/MrLordSith/Alpha-Mod/wiki/ice-desert)
 * [Pre-Classic Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/pre-classic-biome)
 * [Alpha Trees](https://github.com/MrLordSith/Alpha-Mod/wiki/alpha-trees)
 * [Alpha Biome](https://github.com/MrLordSith/Alpha-Mod/wiki/Alpha-Biome)
