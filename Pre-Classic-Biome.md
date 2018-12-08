@@ -1,2 +1,2 @@
-The Pre-Classic biome is a biome that used to be in older versions of Alpha Mod, but was removed due to it being added for it's own dimension later on.
-It had rubydung grass as grass and rubydung rock as dirt.
+The Pre-Classic biome is a biome that used to be in older versions of Alpha Mod, but was removed due to it being added for it's own dimension later on. It is currently in the mod again and there are no plans for removal again either.
+It has rubydung grass as grass and rubydung rock as dirt.
